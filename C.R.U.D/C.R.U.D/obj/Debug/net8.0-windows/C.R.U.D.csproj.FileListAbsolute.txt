@@ -1,0 +1,16 @@
+C:\Users\Estudiante\source\repos\C.R.U.D\C.R.U.D\bin\Debug\net8.0-windows\C.R.U.D.exe
+C:\Users\Estudiante\source\repos\C.R.U.D\C.R.U.D\bin\Debug\net8.0-windows\C.R.U.D.deps.json
+C:\Users\Estudiante\source\repos\C.R.U.D\C.R.U.D\bin\Debug\net8.0-windows\C.R.U.D.runtimeconfig.json
+C:\Users\Estudiante\source\repos\C.R.U.D\C.R.U.D\bin\Debug\net8.0-windows\C.R.U.D.dll
+C:\Users\Estudiante\source\repos\C.R.U.D\C.R.U.D\bin\Debug\net8.0-windows\C.R.U.D.pdb
+C:\Users\Estudiante\source\repos\C.R.U.D\C.R.U.D\obj\Debug\net8.0-windows\C.R.U.D.Form1.resources
+C:\Users\Estudiante\source\repos\C.R.U.D\C.R.U.D\obj\Debug\net8.0-windows\C.R.U.D.csproj.GenerateResource.cache
+C:\Users\Estudiante\source\repos\C.R.U.D\C.R.U.D\obj\Debug\net8.0-windows\C.R.U.D.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Estudiante\source\repos\C.R.U.D\C.R.U.D\obj\Debug\net8.0-windows\C.R.U.D.AssemblyInfoInputs.cache
+C:\Users\Estudiante\source\repos\C.R.U.D\C.R.U.D\obj\Debug\net8.0-windows\C.R.U.D.AssemblyInfo.cs
+C:\Users\Estudiante\source\repos\C.R.U.D\C.R.U.D\obj\Debug\net8.0-windows\C.R.U.D.csproj.CoreCompileInputs.cache
+C:\Users\Estudiante\source\repos\C.R.U.D\C.R.U.D\obj\Debug\net8.0-windows\C.R.U.D.dll
+C:\Users\Estudiante\source\repos\C.R.U.D\C.R.U.D\obj\Debug\net8.0-windows\refint\C.R.U.D.dll
+C:\Users\Estudiante\source\repos\C.R.U.D\C.R.U.D\obj\Debug\net8.0-windows\C.R.U.D.pdb
+C:\Users\Estudiante\source\repos\C.R.U.D\C.R.U.D\obj\Debug\net8.0-windows\C.R.U.D.genruntimeconfig.cache
+C:\Users\Estudiante\source\repos\C.R.U.D\C.R.U.D\obj\Debug\net8.0-windows\ref\C.R.U.D.dll
